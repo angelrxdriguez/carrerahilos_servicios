@@ -1,0 +1,9 @@
+Utilizando la clase Thread y los métodos start() y run(), haremos una carrera de 4 coches.
+La clase coche tendrá de atributos nombre, distanciaRecorrida y velocidadMaxima.
+
+Para simular el avance de cada coche,
+utilizaremos un avance aleatorio entre 0 y velocidadMaxima de cada coche, y utilizaremos también el Thread.sleep(int) para cada iteración.
+Mientras el coche no llegue a la meta, que está a una distancia previamente determinada, sacaremos por pantalla el nombre del coche y la distancia total recorrida.
+Cuando el coche llegue a la meta avisará por pantalla y acabará la ejecución de ese hilo.
+
+Opcionalmente, se pide que una vez un coche llegue a meta, saque por pantalla su posición de llegada respecto a los demás.
